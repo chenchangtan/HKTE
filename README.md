@@ -7,6 +7,9 @@ in a local JSON file; no extra packages or account are required.
 
 - Python 3.10 or later
 
+On Windows, use `py` instead of `python` in the commands below if `python` is
+not on your PATH.
+
 ## Usage
 
 ```shell
@@ -44,6 +47,7 @@ python todo.py delete 1
 
 默认数据文件为用户目录下的 `.todo-list.json`。可以使用 `--file` 指定其他
 文件，并通过 `python -m unittest` 运行测试。
+如果 Windows 上 `python` 命令不可用，可将示例中的 `python` 替换为 `py`。
 
 ## License
 
